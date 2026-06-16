@@ -1,0 +1,97 @@
+.gallery-section {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.gallery-grid {
+    display: grid;
+   
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px; 
+    max-width: 1210px; 
+    width: 100%;
+}
+
+.gallery-item {
+    width: 100%;
+    max-width: 595px;
+    height: 345px;
+    overflow: hidden;
+    cursor: pointer;
+    justify-self: center; 
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: filter 0.3s ease; 
+}
+
+
+.gallery-item:hover img {
+    filter: brightness(0.6);
+}
+
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    .gallery-item {
+        height: auto;
+        aspect-ratio: 595 / 345; 
+    }
+}
+
+
+
+.texx {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  padding: 20px 0; 
+}
+
+.texx img {
+  max-width: 100%;
+  width: 120px;
+  height: auto;
+  display: block;
+}
+
+/* متن */
+.texx p {
+  font-family:cursive;
+  font-size: 2.6rem;
+  font-weight: 400;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+@media (max-width: 768px) {
+  .texx img {
+    width: 100px;
+  }
+
+  .texx p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .texx img {
+    width: 80px;
+  }
+
+  .texx p {
+    font-size: 16px;
+  }
+}

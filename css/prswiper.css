@@ -1,0 +1,291 @@
+
+
+.best-seller-section{
+    width:60%;
+    margin:30px auto 10px;
+    direction:rtl;
+    box-sizing:border-box;
+}
+
+
+
+.pr-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-bottom:12px;
+    margin-bottom:20px;
+    border-bottom:1px solid #e5e5e5;
+}
+
+.pr-title{
+    margin:0;
+    color:#6c8a70;
+    font-size:32px;
+    font-weight:800;
+
+}
+
+.pr-view-all{
+    display:flex;
+    align-items:center;
+    gap:5px;
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+    font-weight:700;
+}
+
+
+
+.prswiper{
+    overflow:hidden;
+    max-width:100%;
+}
+
+.prswiper .swiper-wrapper{
+    align-items:flex-start;
+}
+
+.prswiper .swiper-slide{
+    box-sizing:border-box;
+    overflow:hidden;
+}
+
+
+
+.product-card{
+    text-align:center;
+    cursor:pointer;
+    padding-bottom:10px;
+    overflow:hidden;
+}
+
+
+
+.product-img-box{
+    width:100%;
+    overflow:hidden;
+}
+
+.product-img-box img{
+    width:100%;
+    
+    max-width:228px;
+    aspect-ratio: 228 / 342;
+    height:auto;
+    object-fit:cover;
+    display:block;
+    margin:0 auto;
+    transform:scale(1);
+    transition:transform 0.6s ease;
+}
+
+
+.product-card:hover .product-img-box img{
+    transform:scale(1.04);
+}
+
+
+.product-name{
+    font-size:16px;
+    font-weight:800;
+    color:#222;
+    line-height:1.5;
+    margin:15px 0 8px;
+    padding:0 10px;
+    box-sizing:border-box;
+}
+
+
+
+.product-code{
+    display:block;
+    font-size:12px;
+    color:#999;
+    margin-bottom:10px;
+}
+
+
+
+.product-action{
+    position:relative;
+    width:180px;
+    height:42px;
+    margin:10px auto 0;
+    overflow:hidden;
+    border-radius:6px;
+}
+
+/* price */
+.product-price{
+    width:100%;
+    height:42px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:16px;
+    font-weight:800;
+    color:#222;
+    transition:0.3s ease;
+}
+
+.buy-btn{
+    position:absolute;
+    top:100%;
+    left:0;
+    width:100%;
+    height:42px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#6c8a70;
+    color:#fff;
+    border:none;
+    font-size:15px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+
+.product-card:hover .product-price{
+    opacity:0;
+    transform:translateY(-10px);
+}
+
+.product-card:hover .buy-btn{
+    top:0;
+}
+
+
+
+.prswiper-pagination{
+    position:relative !important;
+    margin-top:10px !important;
+}
+
+.prswiper-pagination .swiper-pagination-bullet{
+    width:8px;
+    height:8px;
+    background:#d4d4d4;
+    opacity:1;
+}
+
+.prswiper-pagination .swiper-pagination-bullet-active{
+    background:#6c8a70;
+}
+
+
+
+@media (max-width:991px){
+
+    .best-seller-section{
+        width:90%;
+    }
+
+    .pr-title{
+        font-size:26px;
+    }
+
+    .product-img-box img{
+        max-width:100%;
+    }
+}
+
+
+
+@media (max-width:767px){
+
+    .best-seller-section{
+        width:100%;
+        padding:0 8px;
+        margin:20px auto 5px;
+    }
+
+    .pr-title{
+        font-size:20px;
+    }
+
+    .product-img-box img{
+        aspect-ratio: 228 / 320;
+    }
+
+    .product-name{
+        font-size:13px;
+        line-height:1.4;
+        margin:10px 0 5px;
+
+        display:-webkit-box;
+        line-clamp:2;
+        -webkit-box-orient:vertical;
+        overflow:hidden;
+    }
+
+    .product-code{
+        font-size:11px;
+    }
+
+    .product-price{
+        font-size:14px;
+    }
+
+    .buy-btn{
+        display:none;
+    }
+
+    .product-card:hover .product-price{
+        opacity:1;
+        transform:none;
+    }
+
+    .product-card:hover .product-img-box img{
+        transform:none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.prswiper{
+    height: auto !important;
+    overflow: hidden;
+}
+
+.prswiper .swiper-wrapper{
+    height: auto !important;
+    align-items: flex-start;
+}
+
+.prswiper .swiper-slide{
+    height: auto !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.best-seller-section{
+    min-height: unset !important;
+    height: auto !important;
+}
+
+
+.product-card{
+    height: auto;
+}
+.swiper{
+    height: auto !important;
+}

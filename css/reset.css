@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+@font-face {
+    font-family: nazanin; 
+    src: url(../font/EpicPinar-Regular.eot); 
+    src: url(../../../Epic\ Pinar-Regular.ttf);
+    src: url(../font/EpicPinar-Regular.woff);
+    src: url(../font/EpicPinar-Regular.woff2)
+
+
+
+body {
+    font-family: nazanin; 
+    direction: rtl; 
+    text-align: right;
+    line-height: 1.6; 
+    margin: 0;
+    padding: 0;
+}
+
+
+input, button, textarea, select {
+    font-family: inherit;
+}

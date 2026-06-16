@@ -1,0 +1,248 @@
+
+.notice-bar {
+    background-color: #f7f7f7;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eaeaea; 
+    font-family: 'IRANSans', 'Vazirmatn', Tahoma, sans-serif; 
+    font-size: 14px;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.notice-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 6px; 
+    text-align: center;
+}
+
+.paypal-img {
+    height: 20px; 
+    width: auto;
+    object-fit: contain;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.whatsapp-link {
+    color: #333333;
+    text-decoration: none;
+    font-weight: bold; 
+    transition: color 0.3s ease;
+}
+
+.whatsapp-link:hover {
+    color: #25D366; 
+}
+
+
+
+
+/* تنظیمات پایه هدر */
+.main-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f0f0; 
+  padding: 10px 0;
+  width: 100%;
+  
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.icons{
+  display: flex;
+  gap: 10px;
+}
+.header-logo img {
+  display: block;
+  width: 110px;
+  height: 84px;
+  object-fit: contain; 
+}
+
+
+.header-nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 35px; 
+}
+
+.header-nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 8px; 
+  transition: color 0.3s ease;
+}
+
+.header-nav ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  background-color: #000;
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.header-nav ul li a:hover::after,
+.header-nav ul li.active a::after {
+  bottom: 0px; 
+  opacity: 1;
+}
+
+.header-nav ul li a:hover,
+.header-nav ul li.active a {
+  color: #000;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+}
+
+.icon-link {
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+}
+
+.icon-link:hover {
+  opacity: 0.6;
+}
+
+
+.currency-dropdown select {
+  appearance: none; 
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: transparent;
+  border: 1px solid #e0e0e0;
+  padding: 6px 30px 6px 10px; 
+  font-family: inherit;
+  font-size: 12px;
+  color: #333;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23333333%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px top 50%;
+  background-size: 8px auto;
+}
+
+.currency-dropdown select:hover {
+  border-color: #b0b0b0;
+}
+
+
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 15px 20px;
+}
+
+.mobile-menu-btn {
+  display: none; 
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.header-nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+
+@media (max-width: 992px) {
+  .mobile-menu-btn {
+    display: block; 
+    order: 1; 
+  }
+
+  .header-logo {
+    order: 2;
+    margin: 0 auto; 
+  }
+
+  .header-actions {
+    order: 3;
+    gap: 10px;
+  }
+
+ 
+  .header-nav {
+    position: fixed;
+    top: 0;
+    right: -100%; 
+    width: 250px;
+    height: 100vh;
+    background-color: #ffffff;
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.1);
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+    padding-top: 80px;
+  }
+
+
+  .header-nav.nav-open {
+    right: 0;
+  }
+
+  .header-nav ul {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+
+  .currency-dropdown {
+    display: none; 
+  }
+}
+
+@media (max-width: 576px) {
+  .header-actions .icon-link:nth-child(2) {
+    display: none; 
+  }
+  .header-logo img {
+    width: 80px;
+    height: auto;
+  }
+}
